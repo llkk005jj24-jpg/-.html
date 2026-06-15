@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>油纸伞</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+        <a href="油纸伞.html">Welcome</a >
+ 	<a href="im.html">im</a >
+        <a href="photo油纸伞.html">photo</a >
+        <a href="new.html">new</a >
+            <a href="new.html">new22</a >
+ </nav>     
+<div class=container>
+<h1>油纸伞主页
+</h1>
+<hr>	
+<font size=4 color=#D8BFD8>	<b>.</b>
+<u>油纸伞</i> </u></font>
+
+ <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>特色推荐</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #deeae0ab; 
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #e6b82e; 
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 40px;
+        }
+
+        .recommend-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .food-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            width: 320px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .food-name {
+            color: #e6b82e; 
+            font-size: 24px;
+            font-weight: bold;
+            margin: 25px 0 15px;
+        }
+
+        .food-desc {
+            color: #887a68; 
+            font-size: 18px;
+            margin-bottom: 30px;
+            
+        }
+        
+    .cursor {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #22c55e;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.1s ease;
+      box-shadow: 0 0 10px #10b981;
+    }
+   
+    @keyframes breathe {
+      0%,100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.02); opacity: 1; }
+    }
+    .breathe {
+      animation: breathe 4s ease-in-out infinite;
+    }
+   
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+    }
+    .card-hover:hover {
+      transform: translateY(-6px) rotate(0.5deg);
+      box-shadow: 0 12px 30px rgba(16, 185, 129, 0.15);
+    }
+  
+    .soft-glow {
+      background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(16,185,129,0.08));
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    .map-container {
+      width: 100%;
+      height: 300px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #f0f9f4;
+    }
+  </style>
+  
+</head>
+<body>
+
+   
+   
+  <div class="cursor"></div>
+    </style
+    
+    </style>
+    
+</head>
+<body>
+    <h2 class="section-title"></h2>
+    <div class="recommend-container">
+        
+        <div class="food-card">
+            <html lang="zh-CN">
+        <div class="food-card"></div>
+            <img src="68245.jpg" width="400">  
+            <h3 class="food-name"></h3>
+            <p class="food-desc"></p >
+        </div>
+
+        
+        <div class="food-card">
+            <img src="76896.jpg" alt="">
+            <h3 class="food-name"></h3>
+            <p class="food-desc"></p >
+        </div>
+
+        
+        <div class="food-card">
+            <img src="38945.jpg" width="400"> 
+            <h3 class="food-name"></h3>
+            <p class="food-desc"></p >
+                
+        </div>
+    </div>
+    <script>
+    
+    const cursor = document.querySelector('.cursor');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+    });
+    document.querySelectorAll('a, .card-hover').forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.style.transform = 'scale(1.5)');
+      el.addEventListener('mouseleave', () => cursor.style.transform = 'scale(1)');
+    });
+
+
+    
+    const ctx = document.getElementById('chinaMap').getContext('2d');
+    new Chart(ctx, {
+      type: 'scatter',
+      data: { datasets: [{ data: [], backgroundColor: '#22c55e' }] },
+      options: { plugins: { legend: { display: false }, title: { display: true, text: '足迹地图' } } }
+    });
+  </script> 
+    
+</body>
+</html>
+
+</div>
+<footer>
+....................................
+</footer>      
+
+</body>
+</html>
+

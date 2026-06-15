@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>科普</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+        <a href="油纸伞.html">Welcome</a >
+ 	<a href="im.html">im</a >
+        <a href="photo油纸伞.html">photo</a >
+        <a href="new.html">new</a >
+            <a href="最后.html">new22</a >
+ </nav>     
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      cursor: none;
+    }
+    body {
+      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background-color: #fdfbf7;
+      color: #2d3748;
+      overflow-x: hidden;
+    }
+    /* 自定义光标 */
+    .cursor {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #22c55e;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.1s ease;
+      box-shadow: 0 0 10px #10b981;
+    }
+    /* 呼吸动画 */
+    @keyframes breathe {
+      0%,100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.02); opacity: 1; }
+    }
+    .breathe {
+      animation: breathe 4s ease-in-out infinite;
+    }
+    /* 卡片悬浮微动 */
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+    }
+    .card-hover:hover {
+      transform: translateY(-6px) rotate(0.5deg);
+      box-shadow: 0 12px 30px rgba(16, 185, 129, 0.15);
+    }
+    /* 柔和渐变光效 */
+    .soft-glow {
+      background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(16,185,129,0.08));
+    }
+    /* 平滑滚动 */
+    html {
+      scroll-behavior: smooth;
+    }
+    /* 地图容器 */
+    .map-container {
+      width: 100%;
+      height: 300px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #f0f9f4;
+    }
+  </style>
+</head>
+<body>
+  <!-- 自定义光标 -->
+  <div class="cursor"></div>
+
+  
+
+  
+  <section id="about" class="py-24 px-6 max-w-5xl mx-auto">
+    <h2 class="text-3xl font-light text-[#166534] mb-12 text-center">关于油纸伞美好寓意</h2>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="bg-white p-8 rounded-2xl shadow-sm card-hover">
+        <p class="text-gray-700 leading-relaxed mb-4">【油纸伞介绍】</p >
+        <p class="text-gray-700 leading-relaxed">油纸伞在中国文化中承载着丰富的吉祥寓意，这也是它备受青睐的原因。
+</p >
+      </div>
+      <div class="space-y-6">
+        <div class="bg-white p-6 rounded-xl shadow-sm card-hover">
+          <h3 class="text-[#10b981] mb-2"></h3>
+          <p class="text-gray-600">团圆美满​​：伞面为圆形，寓意着家庭团圆、生活美满。
+</p >
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm card-hover">
+          <h3 class="text-[#10b981] mb-2"></h3>
+          <p class="text-gray-600">节节高升​​：伞骨为竹，竹子节节生长，寄托了步步高升的美好祝愿。
+</p >
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm card-hover">
+          <h3 class="text-[#10b981] mb-2"></h3>
+          <p class="text-gray-600">​​爱情信物​​：《白蛇传》中许仙与白娘子借伞定情的故事，让油纸伞成为了浪漫爱情的象征。
+</p >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  
+
+  
+
+  
+  <!-- 技能与爱好标签 -->
+  <section id="skills" class="py-24 px-6 max-w-5xl mx-auto bg-[#f0f9f4] rounded-3xl">
+    <h2 class="text-3xl font-light text-[#166534] mb-12 text-center">现实生活中的新角色</h2>
+    <div class="flex flex-wrap gap-4 justify-center mb-10">
+      <span class="px-5 py-2 bg-white rounded-full shadow-sm text-[#166534] card-hover">防晒利器</span>
+      <span class="px-5 py-2 bg-white rounded-full shadow-sm text-[#166534] card-hover">摄影道具</span>
+      <span class="px-5 py-2 bg-white rounded-full shadow-sm text-[#166534] card-hover">家居装饰</span>
+      <span class="px-5 py-2 bg-white rounded-full shadow-sm text-[#166534] card-hover">文化礼品</span>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow-sm card-hover text-center">
+      <h4 class="text-[#10b981] mb-2"></h4>
+      <p class="text-gray-600">如今，虽然尼龙伞已成为主流，但油纸伞并未完全退出历史舞台，而是以新的角色融入现代生活。
+</p >
+    </div>
+  </section>
+
+ 
+
+  <script>
+    // 自定义光标跟随
+    const cursor = document.querySelector('.cursor');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+    });
+    document.querySelectorAll('a, .card-hover').forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.style.transform = 'scale(1.5)');
+      el.addEventListener('mouseleave', () => cursor.style.transform = 'scale(1)');
+    });
+
+    // 简易中国地图占位（可替换真实地图）
+    const ctx = document.getElementById('chinaMap').getContext('2d');
+    new Chart(ctx, {
+      type: 'scatter',
+      data: { datasets: [{ data: [], backgroundColor: '#22c55e' }] },
+      options: { plugins: { legend: { display: false }, title: { display: true, text: '足迹地图' } } }
+    });
+  </script>
+</body>
+</html>
+        </div>
+    </div>
+</body>
+</html>
+......
+</div>
+<footer>
+.................wen00...................
+</footer>             
+
+</body>
+</html>
